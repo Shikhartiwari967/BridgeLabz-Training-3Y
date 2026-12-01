@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Task Manager</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- jQuery CDN -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Task Manager</h1>
+
+        <p class="subtitle">
+            Manage and filter your daily tasks
+        </p>
+
+        <label for="filter">Filter Tasks:</label>
+
+        <select id="filter">
+
+            <option value="all">All Tasks</option>
+
+            <option value="low">Low Priority</option>
+
+            <option value="medium">Medium Priority</option>
+
+            <option value="high">High Priority</option>
+
+            <option value="completed">Completed</option>
+
+        </select>
+
+        <p id="loading">Loading tasks...</p>
+
+        <div id="task-list"></div>
+
+        <p id="message"></p>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
